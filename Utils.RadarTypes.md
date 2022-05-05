@@ -1,0 +1,99 @@
+# Module: Utils/RadarTypes
+
+## Table of contents
+
+### Type aliases
+
+- [Meta](../wiki/Utils.RadarTypes#meta-1)
+- [RadarAddress](../wiki/Utils.RadarTypes#radaraddress-1)
+- [RadarAutocomplete](../wiki/Utils.RadarTypes#radarautocomplete-1)
+- [RadarGeometry](../wiki/Utils.RadarTypes#radargeometry-1)
+
+## Type aliases
+
+### Meta
+
+Ƭ **Meta**: `Object`
+
+The response code from Radar, which should normally be 200
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `code` | `number` | The HTTP status code returned by the radar API |
+
+#### Defined in
+
+coding/raiderride-FUBU/src/Utils/RadarTypes.ts:14
+
+___
+
+### RadarAddress
+
+Ƭ **RadarAddress**: `Object`
+
+An address returned by the radar API
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `addressLabel` | `string` | The textual representation of the street address. |
+| `borough?` | `string` | The borough the address is in. |
+| `city?` | `string` | The city the address is in. |
+| `country` | `string` | The country of the address. |
+| `countryCode` | `string` | The common country code.  **`see`** https://www.iban.com/country-codes |
+| `countryFlag` | `string` | The emoji representation of the country flag.  **`example`** 🇺🇸 for the United States |
+| `county?` | `string` | The countythe address is in. |
+| `formattedAddress` | `string` | The proper formatted address. |
+| `geometry` | [`RadarGeometry`](../wiki/Utils.RadarTypes#radargeometry-1) | A GeoJSON point of the location  **`see`** https://geojson.org/ |
+| `latitude` | `number` | The latitude of the address |
+| `layer` | `string` | The layer that the address is classified under.  **`see`** https://radar.com/documentation/api#autocomplete |
+| `longitude` | `number` | The longitude of the address |
+| `neighborhood?` | `string` | The neighborhood the address is in. |
+| `number?` | `string` | The house number of the address |
+| `placeLabel?` | `string` | The textual representation of the place. |
+| `postalCode?` | `string` | The postal code the address is in.  **`see`** https://en.wikipedia.org/wiki/List_of_postal_codes |
+| `state?` | `string` | The state the address is in (if applicable). |
+| `stateCode?` | `string` | The state code the address is in (if applicable).  **`see`** https://www.bls.gov/respondents/mwr/electronic-data-interchange/appendix-d-usps-state-abbreviations-and-fips-codes.htm |
+
+#### Defined in
+
+coding/raiderride-FUBU/src/Utils/RadarTypes.ts:25
+
+___
+
+### RadarAutocomplete
+
+Ƭ **RadarAutocomplete**: `Object`
+
+Represents a autocomplete result from the Radar API
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `addresses` | [`RadarAddress`](../wiki/Utils.RadarTypes#radaraddress-1)[] |
+| `meta` | [`Meta`](../wiki/Utils.RadarTypes#meta-1) |
+
+#### Defined in
+
+coding/raiderride-FUBU/src/Utils/RadarTypes.ts:5
+
+___
+
+### RadarGeometry
+
+Ƭ **RadarGeometry**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `coordinates` | `number`[] |
+| `type` | `string` |
+
+#### Defined in
+
+coding/raiderride-FUBU/src/Utils/RadarTypes.ts:111
