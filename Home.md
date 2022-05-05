@@ -1,5 +1,3 @@
-<img src="../assets/api.png" />
-
 # Welcome to the API Docs
 
 Welcome to the api documentation section of the raiderRide project.
