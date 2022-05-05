@@ -1,4 +1,5 @@
-## raiderride
+# RaiderRide API Docs
+### Pages
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
